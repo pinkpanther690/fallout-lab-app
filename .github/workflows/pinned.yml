@@ -1,0 +1,9 @@
+name: pinned
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: pinkpanther690/fallout-lab-action@025e4e27c633ac6dbe98b4845c0687c7a0d56630
